@@ -93,3 +93,8 @@ This dashboard helps:
 • Improve occupancy rates
 
 • Support data-driven decision-making
+
+### 📁 Download Power BI File
+Due to GitHub file size limitations, the .pbix file is hosted externally:
+
+👉 [Download Dashboard File]: https://drive.google.com/file/d/1ONsFu5RDseooSfZJPYUvg5lCHPYJHp_E/view?usp=sharing
